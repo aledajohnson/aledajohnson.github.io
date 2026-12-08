@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- ═══════ SEARCH RESULTS & LINK PREVIEWS (this is copy, edit it) ═══════ -->
-  <title>Aleda Johnson</title>
-  <meta name="description" content="Aleda Johnson. Head of Platform and Ecosystem at ACME Capital. I also build interactive installations, small websites and a van.">
+  <title>Aleda Johnson | Program &amp; Experience Designer</title>
+  <meta name="description" content="Programs, public engagement, and participatory art by Aleda Johnson.">
   <meta property="og:title" content="Aleda Johnson">
-  <meta property="og:description" content="Head of Platform and Development at ACME Capital. I also build interactive installations, small websites and a van.">
+  <meta property="og:description" content="Programs, public engagement, and participatory art by Aleda Johnson.">
   <meta property="og:type" content="website">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -19,63 +19,40 @@
 </head>
 <body>
 
-<!-- ═══════ HEADER ═══════ -->
 <header class="site-header">
-  <a class="wordmark" href="#top">aleda<span>.</span></a>
-  <a href="#contact" class="nav-cta">Connect</a>
+  <div class="header-inner">
+    <a class="wordmark" href="#top">Aleda Johnson<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Selected Work</a>
+      <a href="#resume">Résumé</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main id="top">
-
-<!-- ═══════ HERO: intro text left, menu right ═══════ -->
-<section class="hero">
-  <div class="hero-left">
-    <div class="hero-text">
-      <div class="hero-name">
-        <!-- Hover (or tap on touch) swaps to the welding photo. -->
-        <div class="hero-photo">
-          <img class="photo-default" src="images/aleda-headshot.jpg" alt="Aleda">
-          <img class="photo-hover" src="images/aleda-weld.jpg" alt="" aria-hidden="true">
-        </div>
-        <h1>Hello, I'm Aleda</h1>
-      </div>
-      <p class="intro">A venture capital strategist, curious generalist, and enthusiastic instigator of unusual ideas. I work at the intersection of technology, creativity, and human connection, with a particular interest in how we build a future worth being excited about.</p>
-      <p class="intro">By day, I help ambitious ideas find their footing. By night, I'm usually building something strange, gathering interesting people, or conducting highly unscientific experiments in being alive.</p>
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Aleda Johnson</p>
+      <h1 id="intro-title">Program &amp;<br> experience designer<span>.</span></h1>
+      <p class="intro">I design programs and experiences that help people learn together, reflect, and connect. My work spans founder programs, civic engagement, and participatory art.</p>
+      <a class="work-link" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a>
     </div>
-  </div>
+    <figure class="hero-figure">
+      <img src="images/aleda-headshot.jpg" alt="Portrait of Aleda Johnson">
+    </figure>
+  </section>
 
-  <div class="hero-right">
-    <!-- Scrolls straight to the matching section below, since everything lives on one page now. -->
-    <nav class="hero-menu" aria-label="Explore">
-      <a class="menu-item" href="#resume">
-        <img src="images/stickers/resume.png" alt="Resume">
-      </a>
-      <a class="menu-item" href="#projects">
-        <img src="images/stickers/projects.png" alt="Personal Projects">
-      </a>
-      <a class="menu-item" href="#reading">
-        <img src="images/stickers/reading.png" alt="Favorite Books">
-      </a>
-    </nav>
-  </div>
-</section>
-
-<!-- ═══════ PANELS (stacked, one page you scroll down) ═══════ -->
-<div class="panels" id="panels">
-
-  <!-- ═══════ RESUME (each role is a dropdown) ═══════ -->
-  <section class="panel" id="resume">
-    <div class="panel-head">
-      <h2 class="panel-title">Resume</h2>
-      <a class="pill" href="Aleda_Johnson_Resume.pdf">Download PDF</a>
-    </div>
-
+  <div class="panels">
+    <details class="resume" id="resume">
+      <summary>View résumé <span aria-hidden="true"></span></summary>
+      <div class="resume-content">
     <div class="timeline">
 
-      <details class="role" open>
+      <details class="role">
         <summary>
           <span class="when">Nov 2025 to now</span>
-          <span class="what"><strong>Head of Platform &amp; Ecosystem</strong> · ACME Capital</span>
+          <span class="what"><strong>Head of Platform &amp; Development</strong> · ACME Capital</span>
         </summary>
         <ul>
           <li>Lead investor relations and fundraising communications with firm leadership: investor materials, LP engagement, ongoing relationships.</li>
@@ -140,30 +117,87 @@
     </div>
 
     <p class="edu-note"><strong>BA, Liberal Studies, Cum Laude</strong> · University of Wisconsin-Whitewater</p>
-  </section>
-
-  <!-- ═══════ PERSONAL PROJECTS (sites on GitHub) ═══════ -->
-  <section class="panel" id="projects">
-    <h2 class="panel-title">Personal Projects</h2>
-
-    <div class="cards">
-      <div class="card">
-        <a class="card-title" href="https://aledajohnson.github.io/future-of-economics-website/">
-          <span class="tag">installation</span>
-          <h3>A.G.E.N.C.Y.</h3>
-          <p>A civic art piece for the Future of Us Festival, displayed in a physical, futuristic terminal. Visitors compare economic systems, plot their values, and talk to it for a personalized "economic soul type."</p>
-        </a>
-        <span class="stack">HTML · JS · Cloudflare · Claude API</span>
-        <div class="card-links">
-          <a href="https://aledajohnson.github.io/future-of-economics-website/">Visit site →</a>
-          <a href="https://github.com/aledajohnson/future-of-economics-website">GitHub</a>
-        </div>
+        <a class="work-link" href="Aleda_Johnson_Resume.pdf" download>Download résumé PDF</a>
       </div>
+    </details>
 
+    <section class="panel selected" id="projects" aria-labelledby="selected-title">
+      <div class="selected-head">
+        <h2 class="panel-title" id="selected-title">Selected work</h2>
+        <nav class="genre-nav" aria-label="Project categories">
+          <a href="#programs">Programs &amp; Engagement</a>
+          <a href="#art">Immersive Art</a>
+          <a href="#practice">Independent Practice</a>
+        </nav>
+      </div>
+      <div class="genres">
+        <section class="genre" id="programs" aria-labelledby="programs-title">
+          <h3 id="programs-title">Programs &amp;<br> Engagement</h3>
+          <div class="project-list">
+            <details class="project-row">
+              <summary><span class="eyebrow">Atomic Venture Studio</span><strong>Internship Program</strong><span>Built an internship program that drew more than 3,000 applicants annually.</span></summary>
+              <p>My role covered program operations, onboarding, stakeholder coordination, and feedback. I developed repeatable processes so the program could run across ventures and improve from one cycle to the next.</p>
+            </details>
+            <details class="project-row">
+              <summary><span class="eyebrow">ACME Capital</span><strong>Founder Summit</strong><span>Programmed and ran a gathering for 100 founders and guests.</span></summary>
+              <p>I helped shape the program and coordinated the people, vendors, and logistics needed to bring the summit together.</p>
+            </details>
+            <details class="project-row">
+              <summary><span class="eyebrow">Future of Us Festival</span><strong>A.G.E.N.C.Y.</strong><span>Invited festivalgoers to explore their economic values at a fictional terminal.</span></summary>
+              <p>Visitors compared economic systems, plotted their values, and talked with the terminal to discover their “economic soul type.”</p>
+              <p><a href="https://aledajohnson.github.io/future-of-economics-website/">Explore the terminal</a></p>
+            </details>
+          </div>
+        </section>
+
+        <section class="genre" id="art" aria-labelledby="art-title">
+          <h3 id="art-title">Immersive Art</h3>
+          <div class="art-grid">
+            <a class="art-tile lead-tile" href="immersive-art.html#plumbers">
+              <img src="images/art/plumbers/01.jpg" alt="Neon pipes at the Unclog Thyself entrance" loading="lazy">
+              <div><h4>Therapist Plumbers</h4><span>Follow the pipes <b aria-hidden="true">↗</b></span></div>
+            </a>
+            <a class="art-tile" href="immersive-art.html#wackronalds">
+              <img src="images/art/wackronalds/01.jpg" alt="A yellow WackRonalds confessional kiosk" loading="lazy">
+              <div><h4>WackRonalds</h4><span>Visit the drive-through <b aria-hidden="true">↗</b></span></div>
+            </a>
+            <a class="art-tile" href="immersive-art.html#monolith">
+              <img src="images/art/duality-glass/01.jpg" alt="Sunlight behind the glass-block monolith" loading="lazy">
+              <div><h4>300lb Monolith</h4><span>Walk around it <b aria-hidden="true">↗</b></span></div>
+            </a>
+            <a class="art-text-link" href="immersive-art.html#primordial-soup">Primordial Soup <span aria-hidden="true">↗</span></a>
+            <a class="art-text-link" href="immersive-art.html#life-lab">The Life Lab <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+
+        <section class="genre" id="practice" aria-labelledby="practice-title">
+          <h3 id="practice-title">Independent<br> Practice</h3>
+          <div class="project-list">
+            <article class="project-row practice-row">
+              <p class="eyebrow">Roving studio</p>
+              <h4>Odd Form</h4>
+              <p>Shared making sessions and temporary art residencies that give people a structure for making things together.</p>
+              <a href="https://oddform.art/">Visit Odd Form</a>
+            </article>
+            <article class="project-row practice-row">
+              <p class="eyebrow">Cohort program in development</p>
+              <h4>Overture</h4>
+              <p>A guided group program for the transition into retirement, exploring the parts of work people miss and how their routines, relationships, and sense of usefulness change.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="panel" id="other-projects" aria-labelledby="other-title">
+      <h2 class="panel-title" id="other-title">Other things I make</h2>
+      <details class="oddities">
+        <summary>Web Oddities</summary>
+        <div class="cards">
       <div class="card">
         <a class="card-title" href="https://aledajohnson.github.io/kiki-bouba/">
           <span class="tag">live voting</span>
-          <h3>Kiki or Bouba?</h3>
+          <h4>Kiki or Bouba?</h4>
           <p>A birthday party themed activity I built. Visitors vote on whether a word sounds sharp or round, with votes updating in real time.</p>
         </a>
         <span class="stack">HTML · JS · Supabase</span>
@@ -176,7 +210,7 @@
       <div class="card">
         <a class="card-title" href="https://aledajohnson.github.io/fool/">
           <span class="tag">community</span>
-          <h3>Fool's Errand</h3>
+          <h4>Fool's Errand</h4>
           <p>A slow travel concept I'm exploring.</p>
         </a>
         <span class="stack">HTML · CSS</span>
@@ -189,7 +223,7 @@
       <div class="card">
         <a class="card-title" href="https://aledajohnson.github.io/bureau-of-deity-regulation/">
           <span class="tag">joke</span>
-          <h3>Bureau of Deity Regulation</h3>
+          <h4>Bureau of Deity Regulation</h4>
           <p>A fake government portal styled like a 1999 website. Blinking text included.</p>
         </a>
         <span class="stack">One HTML file</span>
@@ -202,7 +236,7 @@
       <div class="card">
         <a class="card-title" href="https://rock-hall-of-fame.netlify.app/">
           <span class="tag">gift</span>
-          <h3>Rock Hall of Fame</h3>
+          <h4>Rock Hall of Fame</h4>
           <p>A birthday present for my mom.</p>
         </a>
         <span class="stack">HTML · JS · Netlify · Claude API</span>
@@ -212,54 +246,8 @@
         </div>
       </div>
 
-      <a class="card card-more" href="https://github.com/aledajohnson">
-        <h3>View GitHub</h3>
-        <p>Claude has helped me bring a lot of digital projects to life.</p>
-      </a>
-    </div>
-
-    <h3 class="group-title">Art Builds</h3>
-    <!-- Drop photos into images/art/<folder>/01.jpg, 02.jpg, 03.jpg. Missing ones show an empty tile. -->
-    <div class="art-blocks">
-      <div class="art-block">
-        <div class="art-photos">
-          <figure class="photo"><img src="images/art/duality-glass/01.jpg" alt="Duality installation photo 1" loading="lazy"></figure>
-          <figure class="photo"><img src="images/art/duality-glass/02.jpg" alt="Duality installation photo 2" loading="lazy"></figure>
-          <figure class="photo"><img src="images/art/duality-glass/03.jpg" alt="Duality installation photo 3" loading="lazy"></figure>
         </div>
-        <span class="tag">Burning Man</span>
-        <h3>300lb Monolith</h3>
-        <p>My first Burning Man art installation, built from recycled glass shower block and wood. Designed to explore light, dark and non-duality: evening light cast shadow patterns on the ground, and flowers on one side were in color while the other side was black and white.</p>
-      </div>
-
-      <div class="art-block">
-        <div class="art-photos">
-          <figure class="photo"><img src="images/art/plumbers/01.jpg" alt="Plumber therapy installation photo 1" loading="lazy"></figure>
-          <figure class="photo"><img src="images/art/plumbers/02.jpg" alt="Plumber therapy installation photo 2" loading="lazy"></figure>
-          <figure class="photo"><img src="images/art/plumbers/03.jpg" alt="Plumber therapy installation photo 3" loading="lazy"></figure>
-        </div>
-        <span class="tag">Immersive event</span>
-        <h3>Therapist Plumbers</h3>
-        <p>An immersive, narrative-driven event about processing emotions, where plumbers acted as therapists helping the main character "unclog" their problems. As part of the plumber team, I helped design the game mechanics and build three interactive neon pipe stations, a fountain, and a hidden plumber's office reached by solving a quest and finding a code at each station. Inside, participants could "process their shit" by writing down something to let go of, reflecting in the infinity toilet mirror, and honoring the fountain of John, an ode to plumbers everywhere.</p>
-      </div>
-
-      <div class="art-block">
-        <div class="art-photos">
-          <figure class="photo"><img src="images/art/wackronalds/01.jpg" alt="WackRonalds installation photo 1" loading="lazy"></figure>
-          <figure class="photo"><img src="images/art/wackronalds/02.jpg" alt="WackRonalds installation photo 2" loading="lazy"></figure>
-          <figure class="photo"><img src="images/art/wackronalds/03.jpg" alt="WackRonalds installation photo 3" loading="lazy"></figure>
-        </div>
-        <span class="tag">Immersive event</span>
-        <h3>WackRonalds</h3>
-        <p>A thematic retro-future event where historians mistook McDonald's for a historic cultural centerpiece akin to religion. As part of the "historians" team, I helped reimagine WackRonald's history, develop a storyline tying into the main narrative, and build three physical, interactive stations: a pool-noodle fry box, an "ordering kiosk" for confessing your sins, and a "values menu" game. A late-night performance included a ball pit, a giant mouth, a giant spoon, and many of the most faithful followers.</p>
-      </div>
-    </div>
-
-    <!-- ═══════ VAN BUILD ═══════
-         Photos live in images/van/. Name them 01.jpg, 02.jpg, 03.jpg ...
-         To add more, copy a <figure> block and bump the number.
-         Captions are optional: add <figcaption>Your caption</figcaption> inside a figure.
-         Any photo that's missing shows as an empty tile until you add it. -->
+      </details>
     <h3 class="group-title" id="van">Van Build</h3>
     <p class="group-sub">A pandemic project. Lots of YouTube learning.</p>
 
@@ -271,7 +259,9 @@
       <figure class="photo"><img src="images/van/05.jpg" alt="Van build photo 5" loading="lazy"></figure>
       <figure class="photo"><img src="images/van/06.jpg" alt="Van build photo 6" loading="lazy"></figure>
     </div>
-  </section>
+
+
+    </section>
 
   <!-- ═══════ READING LIST ═══════
        Each book is one <li>. data-note is what shows when someone clicks the spine.
@@ -334,7 +324,7 @@
       <li><a href="https://www.linkedin.com/in/aledarosejohnson/">LinkedIn</a></li>
       <li><a href="https://github.com/aledajohnson">GitHub</a></li>
       <li><a href="https://www.strava.com/athletes/aleda_johnson">Strava</a></li>
-      <li><a href="Aleda_Johnson_Resume.pdf">Resume (PDF)</a></li>
+      <li><a href="#resume">Résumé</a></li>
     </ul>
   </div>
   <p class="footer-small">© 2026 Aleda Johnson</p>

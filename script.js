@@ -6,6 +6,17 @@ const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+// Open the résumé when following a link directly to it.
+const resume = document.getElementById('resume');
+const openLinkedResume = () => {
+  if (window.location.hash === '#resume') resume.open = true;
+};
+document.querySelectorAll('a[href="#resume"]').forEach(link => {
+  link.addEventListener('click', () => { resume.open = true; });
+});
+window.addEventListener('hashchange', openLinkedResume);
+openLinkedResume();
+
 // ── Van Build: empty tiles for missing photos, and a big-photo viewer ──
 const photos = [...document.querySelectorAll('.photo')];
 photos.forEach((fig, i) => {
