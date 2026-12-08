@@ -264,7 +264,7 @@ button { font: inherit; color: inherit; }
 }
 .work-link:hover { background: var(--cobalt-deep); color: white; }
 .resume { border-block: 1px solid var(--line); }
-.resume > summary, .oddities > summary {
+.resume > summary {
   display: flex; justify-content: space-between; align-items: center; cursor: pointer;
   list-style: none; padding: 17px 0; font-weight: 600; color: var(--cobalt-deep);
 }
@@ -311,8 +311,7 @@ button { font: inherit; color: inherit; }
 .art-tile h4 { font: 600 clamp(22px, 2.5vw, 36px)/1.08 var(--serif); margin: 0 0 5px; }
 .art-tile span { font: 400 14px var(--mono); }
 .art-text-link { padding: 8px 0; text-underline-offset: 4px; font-weight: 600; }
-.oddities { border-block: 1px solid var(--line); }
-.oddities .cards { padding-bottom: 24px; }
+.build-project > p { margin: 0 0 24px; color: var(--ink-soft); }
 
 /* Installation stories */
 .art-page .site-header { position: relative; }
