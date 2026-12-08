@@ -106,12 +106,6 @@ button { font: inherit; color: inherit; }
 .card-title { text-decoration: none; color: inherit; }
 .card h4 { font: 600 24px/1.15 var(--serif); margin: 4px 0 0; }
 .card p { margin: 0; color: var(--ink-soft); font-size: 15px; flex: 1; }
-.tag {
-  align-self: flex-start;
-  font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .05em;
-  background: var(--ice); color: var(--cobalt-deep);
-  padding: 3px 10px; border-radius: 999px;
-}
 .stack { font: 400 12px var(--mono); color: var(--ink-soft); border-top: 1px dashed var(--line); padding-top: 10px; }
 .card-links { display: flex; gap: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
 .card-links a { font: 500 13px var(--mono); color: var(--cobalt-deep); text-decoration: none; }

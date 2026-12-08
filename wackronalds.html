@@ -5,69 +5,108 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WackRonalds | Aleda Johnson</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="journey.css">
-  <script src="journey.js" defer></script>
+  <link rel="stylesheet" href="art-activities.css">
+  <script src="art-activities.js" defer></script>
 </head>
-<body class="journey-page wack">
+<body class="journey-page wack wack-page">
   <header class="journey-nav">
     <a href="index.html#art">← Immersive Art</a>
     <a href="#project-notes">Project notes</a>
   </header>
   <main>
-    <section class="scene scene-intro" id="scene-1" style="--photo-position: 52% 56%; --photo-focus: 53% 58%">
-      <div class="scene-stage">
-        <div class="scene-window">
-          <img class="scene-image" src="images/art/wackronalds/02.jpg" alt="A carton of pool-noodle fries at the edge of a pool." fetchpriority="high" decoding="async">
+    <section class="wack-counter" aria-labelledby="wack-title">
+      <div class="wack-heading">
+        <div>
+          <h1 id="wack-title">WackRonalds</h1>
+          <p class="wack-lore">In the distant future, historians mistook a fast-food chain for a religion. Welcome to the drive-through.</p>
         </div>
-        <div class="scene-copy">
-          <p class="journey-kicker">Collaborative installation</p>
-          <h1>WackRonalds</h1>
-          <p class="chapter-heading">Pull up to the pool</p>
-          <p>In this retro-future, historians mistook a fast-food chain for a religion. A giant carton of pool-noodle fries is your first clue that you’ve arrived.</p>
-          <a class="journey-scroll" href="#scene-2">Scroll to explore <span aria-hidden="true">↓</span></a>
-        </div>
+        <div class="wack-seal" aria-hidden="true">W</div>
       </div>
-    </section>
-
-    <section class="scene" id="scene-2" style="--photo-position: 44% 49%; --photo-focus: 47% 49%">
-      <div class="scene-stage">
-        <div class="scene-window">
-          <img class="scene-image" src="images/art/wackronalds/01.jpg" alt="The yellow Wackfessions kiosk with its keyboard and screen." loading="lazy" decoding="async">
-        </div>
-        <div class="scene-copy">
-          <h2>Place your Wackfession</h2>
-          <p>Sit down at the order kiosk and confess your sins. Then try the Values Menu, a game that asks you to explore what the followers of WackRonalds believe.</p>
-          
-        </div>
+      <div class="wack-board" aria-label="Drive-through menu">
+        <button class="wack-item value-item" type="button" data-open-dialog="values-menu">
+          <span class="wack-icon value-icon" aria-hidden="true"></span>
+          <strong>Values Menu</strong>
+          <span>Pick a principle to go.</span>
+        </button>
+        <button class="wack-item fries-item" type="button" data-open-dialog="poolside-fries">
+          <span class="wack-icon fries-icon" aria-hidden="true"><span>W</span></span>
+          <strong>Poolside Fries</strong>
+          <span>One extra-large carton.</span>
+        </button>
+        <button class="wack-item show-item" type="button" data-open-dialog="ball-pit">
+          <span class="wack-icon pit-icon" aria-hidden="true"></span>
+          <strong>Visit the Ball Pit</strong>
+          <span>See what’s on after hours.</span>
+        </button>
       </div>
-    </section>
-
-    <section class="scene" id="scene-3" style="--photo-position: 52% 50%; --photo-focus: 54% 53%">
-      <div class="scene-stage">
-        <div class="scene-window">
-          <img class="scene-image" src="images/art/wackronalds/03.jpg" alt="Yellow WackRonalds handles arranged in a row." loading="lazy" decoding="async">
-        </div>
-        <div class="scene-copy">
-          <h2>Stay for the late show</h2>
-          <p>The most faithful followers gather for a performance with a ball pit, a giant mouth, and a giant spoon.</p>
-          
-        </div>
+      <div class="wack-order">
+        <p id="wack-ticket" aria-live="polite">Your order is empty.</p>
+        <button type="button" class="activity-button" data-open-dialog="wackfessions">Submit order</button>
       </div>
     </section>
 
     <footer class="journey-end" id="project-notes">
-    <aside class="journey-notes">
-      <h2>My role</h2>
-      <p>I helped the historians team develop WackRonalds’ storyline within the larger event and build the pool-noodle fries, Wackfessions kiosk, and Values Menu game.</p>
-    </aside>
+      <aside class="journey-notes">
+        <h2>My role</h2>
+        <p>I helped the historians team develop WackRonalds’ storyline within the larger event and build the pool-noodle fries, Wackfessions kiosk, and Values Menu game.</p>
+      </aside>
       <nav aria-label="More immersive art">
         <a href="index.html#art">All installations</a>
         <a href="monolith.html">Next · 300lb Monolith <span aria-hidden="true">↗</span></a>
       </nav>
     </footer>
   </main>
+
+  <dialog class="activity-dialog wack-dialog" id="values-menu" aria-labelledby="value-title">
+    <form class="dialog-close" method="dialog"><button type="submit" aria-label="Close">×</button></form>
+    <h2 id="value-title">Values Menu</h2>
+    <p>A little version of the installation’s game. Choose one value to take with you.</p>
+    <form id="values-order" method="dialog">
+      <fieldset class="value-options">
+        <legend>What should a good meal come with?</legend>
+        <label><input type="radio" name="principle" value="Curiosity" required> <span><strong>Curiosity</strong><br>Try something you’ve never ordered.</span></label>
+        <label><input type="radio" name="principle" value="Generosity"> <span><strong>Generosity</strong><br>Give someone else the last fry.</span></label>
+        <label><input type="radio" name="principle" value="Devotion"> <span><strong>Devotion</strong><br>Keep showing up for what matters to you.</span></label>
+      </fieldset>
+      <button class="activity-button" type="submit">Add to order</button>
+    </form>
+  </dialog>
+
+  <dialog class="activity-dialog wack-dialog" id="poolside-fries" aria-labelledby="fries-title">
+    <form class="dialog-close" method="dialog"><button type="submit" aria-label="Close">×</button></form>
+    <h2 id="fries-title">Poolside Fries</h2>
+    <figure class="fries-photo">
+      <img src="images/art/wackronalds/02.jpg" alt="The giant WackRonalds carton of yellow pool-noodle fries beside the pool." loading="lazy">
+      <figcaption>We made the fries from pool noodles.</figcaption>
+    </figure>
+  </dialog>
+
+  <dialog class="activity-dialog wack-dialog" id="ball-pit" aria-labelledby="pit-title">
+    <form class="dialog-close" method="dialog"><button type="submit" aria-label="Close">×</button></form>
+    <h2 id="pit-title">The Late Show</h2>
+    <div class="late-show-drawing" aria-hidden="true">
+      <span class="show-mouth"></span>
+      <span class="show-spoon"></span>
+      <span class="show-balls"></span>
+    </div>
+    <p>After hours, the faithful gathered for a performance with a ball pit, a giant mouth, and a giant spoon.</p>
+  </dialog>
+
+  <dialog class="activity-dialog wack-dialog confessional" id="wackfessions" aria-labelledby="wackfession-title">
+    <form class="dialog-close" method="dialog"><button type="submit" aria-label="Close">×</button></form>
+    <h2 id="wackfession-title">Wackfessions</h2>
+    <form method="dialog" data-private-form autocomplete="off">
+      <label for="confession-note">What small transgression would you like to confess?</label>
+      <textarea autofocus id="confession-note" rows="4" maxlength="1500" aria-describedby="confession-privacy" placeholder="I said I didn’t want fries. I ate half of yours."></textarea>
+      <p class="activity-help" id="confession-privacy">Optional. Anything you write stays on this page and is erased when you finish or close.</p>
+      <button class="activity-button" type="submit">Finish order</button>
+    </form>
+    <div class="activity-result" tabindex="-1" hidden>
+      <p>Order complete. Go in fries.</p>
+      <form method="dialog"><button class="activity-button" type="submit">Back to the menu</button></form>
+    </div>
+  </dialog>
 </body>
 </html>

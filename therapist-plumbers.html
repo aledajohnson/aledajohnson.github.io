@@ -9,7 +9,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="journey.css">
+  <link rel="stylesheet" href="art-activities.css">
   <script src="journey.js" defer></script>
+  <script src="art-activities.js" defer></script>
 </head>
 <body class="journey-page pipe-room">
   <header class="journey-nav">
@@ -52,7 +54,8 @@
         </div>
         <div class="scene-copy">
           <h2>Process your shit</h2>
-          <p>Inside the office, the pace changes. Write down something you want to let go of, look into an infinity toilet mirror, and pay respects at the Fountain of John.</p>
+          <p>Inside the office, the pace changes. Look into an infinity toilet mirror and pay respects at the Fountain of John.</p>
+          <button type="button" class="activity-button" data-open-dialog="flush-note">Write down something you want to let go of</button>
           
         </div>
       </div>
@@ -69,5 +72,20 @@
       </nav>
     </footer>
   </main>
+  <dialog class="activity-dialog plumber-dialog" id="flush-note" aria-labelledby="flush-title">
+    <form class="dialog-close" method="dialog"><button type="submit" aria-label="Close">×</button></form>
+    <h2 id="flush-title">Let it go.</h2>
+    <form method="dialog" data-private-form autocomplete="off">
+      <label for="plumber-note">What are you ready to let go of?</label>
+      <textarea autofocus id="plumber-note" rows="5" maxlength="1500" aria-describedby="flush-privacy" required></textarea>
+      <p class="activity-help" id="flush-privacy">Your note stays on this page and is erased when you flush or close.</p>
+      <button class="activity-button" type="submit">Flush it</button>
+    </form>
+    <div class="activity-result flush-result" tabindex="-1" hidden>
+      <div class="flush-bowl" aria-hidden="true"><span></span></div>
+      <p>Flushed. Your note is gone.</p>
+      <form method="dialog"><button type="submit" class="activity-button">Back to the office</button></form>
+    </div>
+  </dialog>
 </body>
 </html>
