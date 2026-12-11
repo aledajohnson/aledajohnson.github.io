@@ -282,7 +282,7 @@ button { font: inherit; color: inherit; }
   width: 100%; margin: 0; padding: 0; border: 0; border-radius: 10px;
   background: transparent; box-shadow: none; rotate: none; scale: none;
 }
-.van-card .van-hero img { height: auto; aspect-ratio: auto; margin: 0; }
+.van-card .van-hero img { height: auto; aspect-ratio: auto 4040 / 1640; margin: 0; }
 .mapping-cover {
   width: 100%; aspect-ratio: 4/3; border-radius: 10px; margin: -4px 0 4px;
   background:
