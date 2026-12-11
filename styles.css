@@ -278,6 +278,11 @@ button { font: inherit; color: inherit; }
 .project-context p { margin-top: 6px; }
 .project-context .gallery { margin-top: 22px; }
 .van-card { grid-column: 1 / -1; }
+.van-card .van-hero {
+  width: 100%; margin: 0; padding: 0; border: 0; border-radius: 10px;
+  background: transparent; box-shadow: none; rotate: none; scale: none;
+}
+.van-card .van-hero img { height: auto; aspect-ratio: auto; margin: 0; }
 .mapping-cover {
   width: 100%; aspect-ratio: 4/3; border-radius: 10px; margin: -4px 0 4px;
   background:
